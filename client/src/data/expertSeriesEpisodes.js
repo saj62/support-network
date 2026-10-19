@@ -177,6 +177,24 @@ const expertSeriesEpisodes = [
     youtubeUrl: "https://www.youtube.com/watch?v=P10V_XIlSOI",
     organizationUrl: "",
     featured: true,
+  },
+  {
+    id: "jim-rosokoff-ukulele-musician",
+    episodeNumber: 11,
+    title: "Episode #11 - Dr. Rosokoff, M.D, Retired Dermatologist and Passionate Ukulele Musician",
+    shortTitle: "Episode 11: Dr. Jim Rosokoff",
+    guestName: "Dr. Jim Rosokoff",
+    credentials: ["M.D."],
+    organization: "Retired Dermatologist and Passionate Ukulele Musician",
+    description:
+      "Dr. Jim Rosokoff shares wonderful information related to playing the ukulele for seniors and dermatology for older adults.",
+    thumbnail: "/expert_series_thumbnails/GSN_YT_THUMBNAIL_11.png",
+    thumbnailAlt:
+      "Episode 11 with Dr. Jim Rosokoff, M.D, Retired Dermatologist and Passionate Ukulele Musician",
+    youtubeId: "lIzncmceYcs",
+    youtubeUrl: "https://www.youtube.com/watch?v=lIzncmceYcs",
+    organizationUrl: "",
+    featured: true,
   }
 ];
 
