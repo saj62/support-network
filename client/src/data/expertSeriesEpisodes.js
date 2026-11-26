@@ -195,6 +195,24 @@ const expertSeriesEpisodes = [
     youtubeUrl: "https://www.youtube.com/watch?v=lIzncmceYcs",
     organizationUrl: "",
     featured: true,
+  },
+  {
+    id: "kerry-taggart-the-activity-hive",
+    episodeNumber: 12,
+    title: "Episode #12 - Kerry Taggart, Founder of The Activity Hive",
+    shortTitle: "Episode 12: Kerry Taggart",
+    guestName: "Kerry Taggart",
+    credentials: [],
+    organization: "The Activity Hive",
+    description:
+      "Kerry Taggart emphasizes the importance of empowering activity professionals and provides insights into how activities contribute to well being in senior communities.",
+    thumbnail: "/expert_series_thumbnails/GSN_YT_THUMBNAIL_12.png",
+    thumbnailAlt:
+      "Episode 12 with Kerry Taggart, Founder of The Activity Hive",
+    youtubeId: "DgCZ74Y3Qo",
+    youtubeUrl: "https://www.youtube.com/watch?v=_DgCZ74Y3Qo",
+    organizationUrl: "https://www.theactivityhive.uk/home",
+    featured: true,
   }
 ];
 
