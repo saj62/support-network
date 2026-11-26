@@ -209,7 +209,7 @@ const expertSeriesEpisodes = [
     thumbnail: "/expert_series_thumbnails/GSN_YT_THUMBNAIL_12.png",
     thumbnailAlt:
       "Episode 12 with Kerry Taggart, Founder of The Activity Hive",
-    youtubeId: "DgCZ74Y3Qo",
+    youtubeId: "_DgCZ74Y3Qo",
     youtubeUrl: "https://www.youtube.com/watch?v=_DgCZ74Y3Qo",
     organizationUrl: "https://www.theactivityhive.uk/home",
     featured: true,
