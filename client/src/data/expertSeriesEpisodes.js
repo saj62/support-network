@@ -231,6 +231,24 @@ const expertSeriesEpisodes = [
     youtubeUrl: "https://www.youtube.com/watch?v=Tkcm4tIi_o8",
     organizationUrl: "https://www.keepsafecare.com/",
     featured: true,
+  },
+  {
+    id: "colleen-hannigan-hospice-plus-empatia-palliative-care",
+    episodeNumber: 14,
+    title: "Episode #14 - Colleen Hannigan, RN, BSN, CHPN, Hospice Plus & Empatia Palliative Care",
+    shortTitle: "Episode 14: Colleen Hannigan",
+    guestName: "Colleen Hannigan",
+    credentials: ["RN", "BSN", "CHPN"],
+    organization: "Hospice Plus & Empatia Palliative Care",
+    description:
+      "With years of experience as a Certified Hospice and Palliative Nurse, Colleen Hannigan shared wonderful information on hospice and palliative care, common misconceptions related to these services, and how they can support and nurture a patient.",
+    thumbnail: "/expert_series_thumbnails/GSN_YT_THUMBNAIL_14.png",
+    thumbnailAlt:
+      "Episode 14 with Colleen Hannigan, Hospice Plus & Empatia Palliative Care",
+    youtubeId: "P8bOBd2uc-U",
+    youtubeUrl: "https://www.youtube.com/watch?v=P8bOBd2uc-U",
+    organizationUrl: "",
+    featured: true,
   }
 ];
 
