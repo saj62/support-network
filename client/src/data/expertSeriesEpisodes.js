@@ -213,6 +213,24 @@ const expertSeriesEpisodes = [
     youtubeUrl: "https://www.youtube.com/watch?v=_DgCZ74Y3Qo",
     organizationUrl: "https://www.theactivityhive.uk/home",
     featured: true,
+  },
+  {
+    id: "mychel-jones-keep-safe-care",
+    episodeNumber: 13,
+    title: "Episode #13 - Mychel Jones, Director of Keep Safe Care",
+    shortTitle: "Episode 13: Mychel Jones",
+    guestName: "Mychel Jones",
+    credentials: [],
+    organization: "Keep Safe Care",
+    description:
+      "Mychel Jones talked with me about what it means to be an effective caregiver and the importance of empowering caregivers and supporting families.",
+    thumbnail: "/expert_series_thumbnails/GSN_YT_THUMBNAIL_13.png",
+    thumbnailAlt:
+      "Episode 13 with Mychel Jones, Director of Keep Safe Care",
+    youtubeId: "Tkcm4tIi_o8",
+    youtubeUrl: "https://www.youtube.com/watch?v=Tkcm4tIi_o8",
+    organizationUrl: "https://www.keepsafecare.com/",
+    featured: true,
   }
 ];
 
